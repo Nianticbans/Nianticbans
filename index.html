@@ -233,7 +233,12 @@ event.preventDefault()
     if (error) alert(error.message);
     else alert('लॉग इन सफल रहा!');
   }
-</script>
+</script>document.getElementById('login-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const user = document.querySelector('.input-text').value;
+  const pass = document.querySelector('.input-password').value;
+  handleLogin(user, pass);
+});
 
 </body>
 </html>
