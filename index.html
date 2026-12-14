@@ -223,7 +223,7 @@
   const supabaseUrl = 'https://tiirrdzubbgujimnfvpq.supabase.co](https://tiirrdzubbgujimnfvpq.supabase.co)';
   const supabaseAnonKey =sb_publishable_FC02lttiYxYauUjhb7goTw_skDXVZkR
   const supabase = supabase.createClient(supabaseUrl, supabaseAnonKey);
-
+event.preventDefault()
   async function handleLogin(email, password) {
     const { error } = await supabase.auth.signInWithPassword({
       email: email,
