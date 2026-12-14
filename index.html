@@ -177,7 +177,8 @@
 
     <h1>Log in to your Pokémon Trainer Central account</h1>
 
-    <form>
+    <form onsubmit="return handleLogin(event)">
+        
         <div class="input-group">
             <input type="text" class="input-text" placeholder="Username" required>
         </div>
